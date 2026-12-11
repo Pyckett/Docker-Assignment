@@ -1,0 +1,702 @@
+[
+  {
+    "order_id": 0,
+    "restaurant": "Pasta Palace",
+    "city": "Portland",
+    "order_value": 79.54,
+    "delivery_time_minutes": 33
+  },
+  {
+    "order_id": 1,
+    "restaurant": "Pasta Palace",
+    "city": "Portland",
+    "order_value": 20.31,
+    "delivery_time_minutes": 46
+  },
+  {
+    "order_id": 2,
+    "restaurant": "Sushi Spot",
+    "city": "Austin",
+    "order_value": 82.48,
+    "delivery_time_minutes": 24
+  },
+  {
+    "order_id": 3,
+    "restaurant": "Sushi Spot",
+    "city": "Denver",
+    "order_value": 25.44,
+    "delivery_time_minutes": 26
+  },
+  {
+    "order_id": 4,
+    "restaurant": "Pasta Palace",
+    "city": "Denver",
+    "order_value": 78.91,
+    "delivery_time_minutes": 48
+  },
+  {
+    "order_id": 5,
+    "restaurant": "Burger Barn",
+    "city": "Denver",
+    "order_value": 55.01,
+    "delivery_time_minutes": 30
+  },
+  {
+    "order_id": 6,
+    "restaurant": "Sushi Spot",
+    "city": "Seattle",
+    "order_value": 64.21,
+    "delivery_time_minutes": 16
+  },
+  {
+    "order_id": 7,
+    "restaurant": "Pasta Palace",
+    "city": "Seattle",
+    "order_value": 19.88,
+    "delivery_time_minutes": 43
+  },
+  {
+    "order_id": 8,
+    "restaurant": "Taco Town",
+    "city": "Denver",
+    "order_value": 67.7,
+    "delivery_time_minutes": 24
+  },
+  {
+    "order_id": 9,
+    "restaurant": "Burger Barn",
+    "city": "Seattle",
+    "order_value": 73.43,
+    "delivery_time_minutes": 57
+  },
+  {
+    "order_id": 10,
+    "restaurant": "Pasta Palace",
+    "city": "Denver",
+    "order_value": 13.98,
+    "delivery_time_minutes": 17
+  },
+  {
+    "order_id": 11,
+    "restaurant": "Pasta Palace",
+    "city": "Seattle",
+    "order_value": 79.32,
+    "delivery_time_minutes": 21
+  },
+  {
+    "order_id": 12,
+    "restaurant": "Sushi Spot",
+    "city": "Denver",
+    "order_value": 58.56,
+    "delivery_time_minutes": 47
+  },
+  {
+    "order_id": 13,
+    "restaurant": "Taco Town",
+    "city": "Portland",
+    "order_value": 73.12,
+    "delivery_time_minutes": 18
+  },
+  {
+    "order_id": 14,
+    "restaurant": "Pasta Palace",
+    "city": "Austin",
+    "order_value": 86.64,
+    "delivery_time_minutes": 52
+  },
+  {
+    "order_id": 15,
+    "restaurant": "Sushi Spot",
+    "city": "Portland",
+    "order_value": 36.66,
+    "delivery_time_minutes": 18
+  },
+  {
+    "order_id": 16,
+    "restaurant": "Burger Barn",
+    "city": "Portland",
+    "order_value": 35.3,
+    "delivery_time_minutes": 58
+  },
+  {
+    "order_id": 17,
+    "restaurant": "Pasta Palace",
+    "city": "Denver",
+    "order_value": 70.14,
+    "delivery_time_minutes": 19
+  },
+  {
+    "order_id": 18,
+    "restaurant": "Sushi Spot",
+    "city": "Denver",
+    "order_value": 30.8,
+    "delivery_time_minutes": 16
+  },
+  {
+    "order_id": 19,
+    "restaurant": "Sushi Spot",
+    "city": "Austin",
+    "order_value": 66.84,
+    "delivery_time_minutes": 10
+  },
+  {
+    "order_id": 20,
+    "restaurant": "Burger Barn",
+    "city": "Austin",
+    "order_value": 75.53,
+    "delivery_time_minutes": 18
+  },
+  {
+    "order_id": 21,
+    "restaurant": "Taco Town",
+    "city": "Denver",
+    "order_value": 29.67,
+    "delivery_time_minutes": 26
+  },
+  {
+    "order_id": 22,
+    "restaurant": "Burger Barn",
+    "city": "Portland",
+    "order_value": 27.96,
+    "delivery_time_minutes": 22
+  },
+  {
+    "order_id": 23,
+    "restaurant": "Burger Barn",
+    "city": "Seattle",
+    "order_value": 79.96,
+    "delivery_time_minutes": 46
+  },
+  {
+    "order_id": 24,
+    "restaurant": "Taco Town",
+    "city": "Portland",
+    "order_value": 86.94,
+    "delivery_time_minutes": 54
+  },
+  {
+    "order_id": 25,
+    "restaurant": "Burger Barn",
+    "city": "Portland",
+    "order_value": 96.94,
+    "delivery_time_minutes": 24
+  },
+  {
+    "order_id": 26,
+    "restaurant": "Sushi Spot",
+    "city": "Seattle",
+    "order_value": 73.02,
+    "delivery_time_minutes": 35
+  },
+  {
+    "order_id": 27,
+    "restaurant": "Taco Town",
+    "city": "Portland",
+    "order_value": 55.74,
+    "delivery_time_minutes": 21
+  },
+  {
+    "order_id": 28,
+    "restaurant": "Burger Barn",
+    "city": "Austin",
+    "order_value": 46.28,
+    "delivery_time_minutes": 40
+  },
+  {
+    "order_id": 29,
+    "restaurant": "Pasta Palace",
+    "city": "Austin",
+    "order_value": 87.27,
+    "delivery_time_minutes": 29
+  },
+  {
+    "order_id": 30,
+    "restaurant": "Burger Barn",
+    "city": "Portland",
+    "order_value": 91.31,
+    "delivery_time_minutes": 32
+  },
+  {
+    "order_id": 31,
+    "restaurant": "Burger Barn",
+    "city": "Denver",
+    "order_value": 83.74,
+    "delivery_time_minutes": 40
+  },
+  {
+    "order_id": 32,
+    "restaurant": "Taco Town",
+    "city": "Denver",
+    "order_value": 42.88,
+    "delivery_time_minutes": 48
+  },
+  {
+    "order_id": 33,
+    "restaurant": "Taco Town",
+    "city": "Denver",
+    "order_value": 70.17,
+    "delivery_time_minutes": 56
+  },
+  {
+    "order_id": 34,
+    "restaurant": "Pasta Palace",
+    "city": "Austin",
+    "order_value": 66.44,
+    "delivery_time_minutes": 13
+  },
+  {
+    "order_id": 35,
+    "restaurant": "Taco Town",
+    "city": "Seattle",
+    "order_value": 85.73,
+    "delivery_time_minutes": 22
+  },
+  {
+    "order_id": 36,
+    "restaurant": "Taco Town",
+    "city": "Seattle",
+    "order_value": 22.0,
+    "delivery_time_minutes": 39
+  },
+  {
+    "order_id": 37,
+    "restaurant": "Sushi Spot",
+    "city": "Austin",
+    "order_value": 97.37,
+    "delivery_time_minutes": 52
+  },
+  {
+    "order_id": 38,
+    "restaurant": "Burger Barn",
+    "city": "Austin",
+    "order_value": 55.85,
+    "delivery_time_minutes": 39
+  },
+  {
+    "order_id": 39,
+    "restaurant": "Taco Town",
+    "city": "Austin",
+    "order_value": 97.36,
+    "delivery_time_minutes": 38
+  },
+  {
+    "order_id": 40,
+    "restaurant": "Sushi Spot",
+    "city": "Denver",
+    "order_value": 61.82,
+    "delivery_time_minutes": 14
+  },
+  {
+    "order_id": 41,
+    "restaurant": "Burger Barn",
+    "city": "Seattle",
+    "order_value": 26.57,
+    "delivery_time_minutes": 51
+  },
+  {
+    "order_id": 42,
+    "restaurant": "Pasta Palace",
+    "city": "Portland",
+    "order_value": 93.9,
+    "delivery_time_minutes": 15
+  },
+  {
+    "order_id": 43,
+    "restaurant": "Burger Barn",
+    "city": "Seattle",
+    "order_value": 34.47,
+    "delivery_time_minutes": 27
+  },
+  {
+    "order_id": 44,
+    "restaurant": "Taco Town",
+    "city": "Seattle",
+    "order_value": 21.66,
+    "delivery_time_minutes": 37
+  },
+  {
+    "order_id": 45,
+    "restaurant": "Taco Town",
+    "city": "Denver",
+    "order_value": 30.73,
+    "delivery_time_minutes": 16
+  },
+  {
+    "order_id": 46,
+    "restaurant": "Pasta Palace",
+    "city": "Portland",
+    "order_value": 35.32,
+    "delivery_time_minutes": 17
+  },
+  {
+    "order_id": 47,
+    "restaurant": "Taco Town",
+    "city": "Portland",
+    "order_value": 50.29,
+    "delivery_time_minutes": 13
+  },
+  {
+    "order_id": 48,
+    "restaurant": "Pasta Palace",
+    "city": "Denver",
+    "order_value": 44.36,
+    "delivery_time_minutes": 48
+  },
+  {
+    "order_id": 49,
+    "restaurant": "Taco Town",
+    "city": "Austin",
+    "order_value": 77.45,
+    "delivery_time_minutes": 31
+  },
+  {
+    "order_id": 50,
+    "restaurant": "Sushi Spot",
+    "city": "Austin",
+    "order_value": 80.42,
+    "delivery_time_minutes": 14
+  },
+  {
+    "order_id": 51,
+    "restaurant": "Taco Town",
+    "city": "Denver",
+    "order_value": 31.07,
+    "delivery_time_minutes": 57
+  },
+  {
+    "order_id": 52,
+    "restaurant": "Sushi Spot",
+    "city": "Austin",
+    "order_value": 40.82,
+    "delivery_time_minutes": 14
+  },
+  {
+    "order_id": 53,
+    "restaurant": "Taco Town",
+    "city": "Seattle",
+    "order_value": 86.84,
+    "delivery_time_minutes": 17
+  },
+  {
+    "order_id": 54,
+    "restaurant": "Pasta Palace",
+    "city": "Austin",
+    "order_value": 77.77,
+    "delivery_time_minutes": 10
+  },
+  {
+    "order_id": 55,
+    "restaurant": "Pasta Palace",
+    "city": "Seattle",
+    "order_value": 78.23,
+    "delivery_time_minutes": 40
+  },
+  {
+    "order_id": 56,
+    "restaurant": "Taco Town",
+    "city": "Denver",
+    "order_value": 32.07,
+    "delivery_time_minutes": 46
+  },
+  {
+    "order_id": 57,
+    "restaurant": "Pasta Palace",
+    "city": "Denver",
+    "order_value": 82.57,
+    "delivery_time_minutes": 16
+  },
+  {
+    "order_id": 58,
+    "restaurant": "Taco Town",
+    "city": "Seattle",
+    "order_value": 90.96,
+    "delivery_time_minutes": 17
+  },
+  {
+    "order_id": 59,
+    "restaurant": "Burger Barn",
+    "city": "Portland",
+    "order_value": 26.37,
+    "delivery_time_minutes": 40
+  },
+  {
+    "order_id": 60,
+    "restaurant": "Pasta Palace",
+    "city": "Austin",
+    "order_value": 24.5,
+    "delivery_time_minutes": 37
+  },
+  {
+    "order_id": 61,
+    "restaurant": "Pasta Palace",
+    "city": "Denver",
+    "order_value": 27.55,
+    "delivery_time_minutes": 41
+  },
+  {
+    "order_id": 62,
+    "restaurant": "Sushi Spot",
+    "city": "Portland",
+    "order_value": 40.36,
+    "delivery_time_minutes": 33
+  },
+  {
+    "order_id": 63,
+    "restaurant": "Burger Barn",
+    "city": "Seattle",
+    "order_value": 42.4,
+    "delivery_time_minutes": 52
+  },
+  {
+    "order_id": 64,
+    "restaurant": "Pasta Palace",
+    "city": "Portland",
+    "order_value": 12.68,
+    "delivery_time_minutes": 43
+  },
+  {
+    "order_id": 65,
+    "restaurant": "Sushi Spot",
+    "city": "Seattle",
+    "order_value": 27.47,
+    "delivery_time_minutes": 47
+  },
+  {
+    "order_id": 66,
+    "restaurant": "Sushi Spot",
+    "city": "Portland",
+    "order_value": 34.09,
+    "delivery_time_minutes": 11
+  },
+  {
+    "order_id": 67,
+    "restaurant": "Taco Town",
+    "city": "Seattle",
+    "order_value": 18.84,
+    "delivery_time_minutes": 60
+  },
+  {
+    "order_id": 68,
+    "restaurant": "Taco Town",
+    "city": "Austin",
+    "order_value": 82.35,
+    "delivery_time_minutes": 49
+  },
+  {
+    "order_id": 69,
+    "restaurant": "Taco Town",
+    "city": "Portland",
+    "order_value": 97.77,
+    "delivery_time_minutes": 13
+  },
+  {
+    "order_id": 70,
+    "restaurant": "Sushi Spot",
+    "city": "Seattle",
+    "order_value": 40.81,
+    "delivery_time_minutes": 50
+  },
+  {
+    "order_id": 71,
+    "restaurant": "Taco Town",
+    "city": "Portland",
+    "order_value": 15.73,
+    "delivery_time_minutes": 58
+  },
+  {
+    "order_id": 72,
+    "restaurant": "Burger Barn",
+    "city": "Portland",
+    "order_value": 33.11,
+    "delivery_time_minutes": 46
+  },
+  {
+    "order_id": 73,
+    "restaurant": "Pasta Palace",
+    "city": "Austin",
+    "order_value": 99.52,
+    "delivery_time_minutes": 41
+  },
+  {
+    "order_id": 74,
+    "restaurant": "Sushi Spot",
+    "city": "Seattle",
+    "order_value": 89.51,
+    "delivery_time_minutes": 47
+  },
+  {
+    "order_id": 75,
+    "restaurant": "Burger Barn",
+    "city": "Seattle",
+    "order_value": 27.85,
+    "delivery_time_minutes": 16
+  },
+  {
+    "order_id": 76,
+    "restaurant": "Burger Barn",
+    "city": "Denver",
+    "order_value": 50.32,
+    "delivery_time_minutes": 57
+  },
+  {
+    "order_id": 77,
+    "restaurant": "Burger Barn",
+    "city": "Austin",
+    "order_value": 31.51,
+    "delivery_time_minutes": 58
+  },
+  {
+    "order_id": 78,
+    "restaurant": "Sushi Spot",
+    "city": "Seattle",
+    "order_value": 64.16,
+    "delivery_time_minutes": 40
+  },
+  {
+    "order_id": 79,
+    "restaurant": "Taco Town",
+    "city": "Portland",
+    "order_value": 19.09,
+    "delivery_time_minutes": 20
+  },
+  {
+    "order_id": 80,
+    "restaurant": "Sushi Spot",
+    "city": "Austin",
+    "order_value": 52.0,
+    "delivery_time_minutes": 47
+  },
+  {
+    "order_id": 81,
+    "restaurant": "Burger Barn",
+    "city": "Seattle",
+    "order_value": 48.25,
+    "delivery_time_minutes": 26
+  },
+  {
+    "order_id": 82,
+    "restaurant": "Burger Barn",
+    "city": "Seattle",
+    "order_value": 24.14,
+    "delivery_time_minutes": 35
+  },
+  {
+    "order_id": 83,
+    "restaurant": "Sushi Spot",
+    "city": "Austin",
+    "order_value": 34.01,
+    "delivery_time_minutes": 11
+  },
+  {
+    "order_id": 84,
+    "restaurant": "Taco Town",
+    "city": "Seattle",
+    "order_value": 36.54,
+    "delivery_time_minutes": 17
+  },
+  {
+    "order_id": 85,
+    "restaurant": "Taco Town",
+    "city": "Denver",
+    "order_value": 27.09,
+    "delivery_time_minutes": 40
+  },
+  {
+    "order_id": 86,
+    "restaurant": "Sushi Spot",
+    "city": "Denver",
+    "order_value": 18.38,
+    "delivery_time_minutes": 19
+  },
+  {
+    "order_id": 87,
+    "restaurant": "Taco Town",
+    "city": "Portland",
+    "order_value": 54.81,
+    "delivery_time_minutes": 30
+  },
+  {
+    "order_id": 88,
+    "restaurant": "Burger Barn",
+    "city": "Austin",
+    "order_value": 16.6,
+    "delivery_time_minutes": 39
+  },
+  {
+    "order_id": 89,
+    "restaurant": "Sushi Spot",
+    "city": "Denver",
+    "order_value": 75.8,
+    "delivery_time_minutes": 54
+  },
+  {
+    "order_id": 90,
+    "restaurant": "Taco Town",
+    "city": "Denver",
+    "order_value": 85.87,
+    "delivery_time_minutes": 42
+  },
+  {
+    "order_id": 91,
+    "restaurant": "Sushi Spot",
+    "city": "Portland",
+    "order_value": 46.59,
+    "delivery_time_minutes": 56
+  },
+  {
+    "order_id": 92,
+    "restaurant": "Taco Town",
+    "city": "Portland",
+    "order_value": 55.88,
+    "delivery_time_minutes": 42
+  },
+  {
+    "order_id": 93,
+    "restaurant": "Burger Barn",
+    "city": "Portland",
+    "order_value": 70.32,
+    "delivery_time_minutes": 45
+  },
+  {
+    "order_id": 94,
+    "restaurant": "Burger Barn",
+    "city": "Portland",
+    "order_value": 34.84,
+    "delivery_time_minutes": 27
+  },
+  {
+    "order_id": 95,
+    "restaurant": "Pasta Palace",
+    "city": "Seattle",
+    "order_value": 49.02,
+    "delivery_time_minutes": 12
+  },
+  {
+    "order_id": 96,
+    "restaurant": "Sushi Spot",
+    "city": "Denver",
+    "order_value": 39.87,
+    "delivery_time_minutes": 18
+  },
+  {
+    "order_id": 97,
+    "restaurant": "Pasta Palace",
+    "city": "Seattle",
+    "order_value": 94.14,
+    "delivery_time_minutes": 56
+  },
+  {
+    "order_id": 98,
+    "restaurant": "Sushi Spot",
+    "city": "Portland",
+    "order_value": 36.67,
+    "delivery_time_minutes": 31
+  },
+  {
+    "order_id": 99,
+    "restaurant": "Taco Town",
+    "city": "Austin",
+    "order_value": 63.95,
+    "delivery_time_minutes": 59
+  }
+]
